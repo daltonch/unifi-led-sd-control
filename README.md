@@ -48,10 +48,6 @@ com.daltonch.unifi-led.sdPlugin/
 └── images/                 # Button icons
 ```
 
-## API Documentation
-
-See [Unifi-connect.md](Unifi-connect.md) for the reverse-engineered UniFi Connect API documentation.
-
 ## License
 
 MIT
