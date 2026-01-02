@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <defs>
+    <linearGradient id="unifiGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00a8e8"/>
+      <stop offset="100%" stop-color="#0077b6"/>
+    </linearGradient>
+    <linearGradient id="bulbHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="subtleGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="72" cy="72" r="68" fill="#1a1a2e" stroke="url(#unifiGradient)" stroke-width="3"/>
+  <path d="M72 24 C48 24 32 44 32 66 C32 82 40 94 52 104 L52 112 L92 112 L92 104 C104 94 112 82 112 66 C112 44 96 24 72 24 Z" fill="url(#unifiGradient)" filter="url(#subtleGlow)"/>
+  <ellipse cx="62" cy="55" rx="18" ry="22" fill="url(#bulbHighlight)"/>
+  <rect x="52" y="112" width="40" height="6" rx="2" fill="#4a4a5e"/>
+  <rect x="56" y="118" width="32" height="5" rx="2" fill="#3a3a4e"/>
+  <rect x="60" y="123" width="24" height="5" rx="2" fill="#4a4a5e"/>
+  <g stroke="#00a8e8" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M26 46 Q16 66 26 86" stroke-linecap="round"/>
+    <path d="M18 40 Q4 66 18 92" stroke-linecap="round"/>
+    <path d="M118 46 Q128 66 118 86" stroke-linecap="round"/>
+    <path d="M126 40 Q140 66 126 92" stroke-linecap="round"/>
+  </g>
+</svg>

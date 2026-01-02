@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "UniFi LED Control",
+  "Version": "1.0.0",
+  "Author": "Dalton",
+  "Description": "Control UniFi LED lights via the Connect API",
+  "Category": "Smart Home",
+  "CategoryIcon": "images/category",
+  "Icon": "images/plugin",
+  "URL": "https://github.com/daltonch/unifi-led-sd-control",
+  "SDKVersion": 2,
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "6.4"
+  },
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
+  "CodePath": "plugin.js",
+  "Actions": [
+    {
+      "Name": "Toggle Light",
+      "UUID": "com.daltonch.unifi-led.toggle",
+      "Icon": "images/light-off",
+      "Tooltip": "Toggle UniFi LED light on/off",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/light-off",
+          "TitleAlignment": "bottom",
+          "FontSize": "12"
+        },
+        {
+          "Image": "images/light-on",
+          "TitleAlignment": "bottom",
+          "FontSize": "12"
+        }
+      ],
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "VisibleInActionsList": true,
+      "SupportedInMultiActions": true
+    },
+    {
+      "Name": "Brightness",
+      "UUID": "com.daltonch.unifi-led.brightness",
+      "Icon": "images/dial-icon",
+      "Tooltip": "Adjust UniFi LED brightness",
+      "Controllers": ["Encoder"],
+      "States": [
+        {
+          "Image": "images/dial-icon"
+        }
+      ],
+      "Encoder": {
+        "layout": "$B1",
+        "TriggerDescription": {
+          "Rotate": "Adjust brightness",
+          "Push": "Toggle on/off",
+          "Touch": "Preset levels"
+        }
+      },
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "VisibleInActionsList": true
+    }
+  ]
+}

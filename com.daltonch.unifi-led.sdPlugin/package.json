@@ -1,0 +1,20 @@
+{
+  "name": "com.daltonch.unifi-led",
+  "version": "1.0.0",
+  "description": "Stream Deck plugin to control UniFi LED lights",
+  "main": "plugin.js",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "lint": "eslint plugin.js"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^1.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  },
+  "author": "Dalton",
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <defs>
+    <linearGradient id="bulbGradientOn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe566"/>
+      <stop offset="100%" stop-color="#ffcc00"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="innerGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffcc00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="64" rx="56" ry="52" fill="#ffcc00" opacity="0.2" filter="url(#glow)"/>
+  <path d="M72 16 C42 16 24 40 24 64 C24 82 34 96 48 106 L48 116 L96 116 L96 106 C110 96 120 82 120 64 C120 40 102 16 72 16 Z" fill="url(#bulbGradientOn)" stroke="#e6b800" stroke-width="2" filter="url(#glow)"/>
+  <ellipse cx="72" cy="55" rx="32" ry="28" fill="url(#innerGlow)"/>
+  <rect x="48" y="116" width="48" height="8" rx="2" fill="#8c8c8c"/>
+  <rect x="52" y="124" width="40" height="6" rx="2" fill="#737373"/>
+  <rect x="56" y="130" width="32" height="6" rx="2" fill="#8c8c8c"/>
+  <path d="M60 136 L84 136 L76 144 L68 144 Z" fill="#737373"/>
+  <path d="M60 70 Q66 50 72 70 Q78 90 84 70" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+</svg>

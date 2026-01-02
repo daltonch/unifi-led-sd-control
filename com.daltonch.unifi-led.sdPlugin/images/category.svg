@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
+  <defs>
+    <linearGradient id="catBulbGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#0288d1"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 6 L6 24 L6 50 L50 50 L50 24 Z" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M28 18 C20 18 15 26 15 32 C15 38 19 42 24 45 L24 48 L32 48 L32 45 C37 42 41 38 41 32 C41 26 36 18 28 18 Z" fill="url(#catBulbGradient)" stroke="#03a9f4" stroke-width="1"/>
+  <g stroke="#4fc3f7" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+    <line x1="28" y1="12" x2="28" y2="15"/>
+    <line x1="44" y1="32" x2="41" y2="32"/>
+    <line x1="12" y1="32" x2="15" y2="32"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <defs>
+    <linearGradient id="bulbGradientOff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a5a5a"/>
+      <stop offset="100%" stop-color="#3a3a3a"/>
+    </linearGradient>
+  </defs>
+  <path d="M72 16 C42 16 24 40 24 64 C24 82 34 96 48 106 L48 116 L96 116 L96 106 C110 96 120 82 120 64 C120 40 102 16 72 16 Z" fill="url(#bulbGradientOff)" stroke="#4a4a4a" stroke-width="2"/>
+  <rect x="48" y="116" width="48" height="8" rx="2" fill="#4a4a4a"/>
+  <rect x="52" y="124" width="40" height="6" rx="2" fill="#3a3a3a"/>
+  <rect x="56" y="130" width="32" height="6" rx="2" fill="#4a4a4a"/>
+  <path d="M60 136 L84 136 L76 144 L68 144 Z" fill="#3a3a3a"/>
+  <path d="M60 70 Q66 50 72 70 Q78 90 84 70" fill="none" stroke="#4a4a4a" stroke-width="3" stroke-linecap="round"/>
+</svg>
